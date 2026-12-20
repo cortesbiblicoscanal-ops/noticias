@@ -1,163 +1,219 @@
 [
     {
-        "titulo": "Conhecida como cidade da pesca, Luzilândia reúne história, fé e tradição natalina no Piauí",
-        "link": "https://g1.globo.com/pi/piaui/piaui-de-riquezas/noticia/2026/12/19/luzilandia-piaui.ghtml",
+        "titulo": "Macaé atualiza plano de contingência para chuvas intensas e ondas de calor",
+        "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/20/macae-atualiza-plano-de-contingencia-para-chuvas-intensas-e-ondas-de-calor.ghtml",
+        "data": "20/12/2026 03:03",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/VXKSUYwWMTpNrGBbsLGLggBZXUc=/424x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/g/5/Owg1AnSdiKQaDHO79CQA/foto-capa-defesa-civil.jpeg"
+    },
+    {
+        "titulo": "Timemania hoje: resultado do concurso 2483 e números sorteados",
+        "link": "https://g1.globo.com/loterias/timemania/noticia/2026/12/20/timemania-hoje-resultado-do-concurso-2483-e-numeros-sorteados.ghtml",
+        "data": "20/12/2026 03:01",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/N1sIAI48tjo6Y9wma0Q_VLUslKQ=/1900x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/A/9/KYABd2Qhy18rAkmKQF3w/volante-timemania.jpg"
+    },
+    {
+        "titulo": "Dia de Sorte hoje: resultado do concurso 1377 e números sorteados",
+        "link": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/20/dia-de-sorte-hoje-resultado-do-concurso-1377-e-numeros-sorteados.ghtml",
+        "data": "20/12/2026 03:01",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/bbxX0y_CbH46dUXaAGkDH-1b-hE=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/X/p/qPpsDkRR6jHhwhLAVv2A/volatne-dia-de-sorte.jpeg"
+    },
+    {
+        "titulo": "Loteria Federal hoje: resultado do concurso 6127 e números sorteados",
+        "link": "https://g1.globo.com/loterias/loteria-federal/noticia/2026/12/20/loteria-federal-hoje-resultado-do-concurso-6127-e-numeros-sorteados.ghtml",
+        "data": "20/12/2026 03:01",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/ctFTpJbCpeU9nn8IcRzKy3RNsCo=/583x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/f/41PaWjSGOWo8I7j3uNow/voltantes-federal.jpg"
+    },
+    {
+        "titulo": "Quina hoje: resultado do concurso 7191 e números sorteados",
+        "link": "https://g1.globo.com/loterias/quina/noticia/2026/12/20/quina-hoje-resultado-do-concurso-7191-e-numeros-sorteados.ghtml",
+        "data": "20/12/2026 03:01",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/yPywyXpP8ZI3_ELjpDJ5Q9VqV-c=/1280x0/filters:format(jpeg)/https://s04.video.glbimg.com/x720/12526443.jpg"
+    },
+    {
+        "titulo": "Lotofácil hoje: resultado do concurso 3859 e números sorteados",
+        "link": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/20/lotofacil-hoje-resultado-do-concurso-3859-e-numeros-sorteados.ghtml",
+        "data": "20/12/2026 03:01",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/4YHTsppCyjs4PF-la2kTxanIjCE=/638x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/w/uDFOvwTp2PZDkoZsLmfA/voltantes-lotofacil.png"
+    },
+    {
+        "titulo": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+        "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+        "data": "20/12/2026 03:00",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/3SEKkUVHfI1wWkC7tWfRcE5UXKQ=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/e/hiO7y9SXKi0oruhw3PBA/prazo-dasn-mei-2022-1170x780.jpg-p28303-cover-image-resized-1-.jpg"
+    },
+    {
+        "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+        "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+        "data": "20/12/2026 03:00",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/VYoqzopUKBpc3P7BONDVG2oq_Pw=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/i/ysQdWZTayVOEbOqZcLxw/dados-2.jpg"
+    },
+    {
+        "titulo": "Guitarrista Guilherme Held grava o segundo álbum solo com Leoni, Tulipa Ruiz, Frejat, Ava Rocha e Romulo Fróes",
+        "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/20/guitarrista-guilherme-held-grava-o-segundo-album-solo-com-leoni-tulipa-ruiz-frejat-ava-rocha-e-romulo-froes.ghtml",
+        "data": "20/12/2026 03:00",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/VgnRkm4R1kND7Unzz56D_ysh_yU=/550x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/b/NzLbthQWAuLtniAEpatQ/heldleoni.jpg"
+    },
+    {
+        "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+        "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+        "data": "20/12/2026 03:00",
+        "fonte": "G1",
+        "metodo": "RSS",
+        "image": "https://s2-g1.glbimg.com/HSqYt52nIuyQ319oKngSFG90xI0=/2048x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Y/x/Gwrs1uTAAilUcSJ1JmZA/lula.jpg"
+    },
+    {
+        "titulo": "Fundador e ex-presidente da Embrapa, economista Eliseu Alves morre aos 95 anos",
+        "link": "https://www.cnnbrasil.com.br/economia/fundador-e-ex-presidente-da-embrapa-eliseu-alves-morre-aos-95-anos/",
+        "data": "20/12/2026 01:49",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/eliseu-alves.jpeg?w=640&h=426&crop=1"
+    },
+    {
+        "titulo": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de ônibus no 2º turno",
+        "link": "https://www.cnnbrasil.com.br/politica/tse-admite-acao-contra-prefeito-de-salvador-e-flavio-bolsonaro-por-reducao-de-onibus-no-2o-turno/",
+        "data": "20/12/2026 00:45",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/flavio-bolsonaro-bruno-reis.png?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "Card icônico de Michael Jordan é leiloado por valor histórico; veja",
+        "link": "https://www.cnnbrasil.com.br/esportes/basquete/card-iconico-de-michael-jordan-e-leiloado-por-valor-historico-veja/",
+        "data": "20/12/2026 00:31",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Card-Jordan.webp?w=770&h=458&crop=1"
+    },
+    {
+        "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
+        "link": "https://www.cnnbrasil.com.br/nacional/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
+        "data": "20/12/2026 00:02",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/aviao-rj-e1797725310907.jpg?w=960&h=540&crop=1"
+    },
+    {
+        "titulo": "Protesto contra Milei marca 25 anos da crise que levou à fuga de presidente na Argentina",
+        "link": "https://www.cnnbrasil.com.br/internacional/protesto-contra-milei-marca-25-anos-da-crise-que-levou-a-fuga-de-presidente-na-argentina/",
+        "data": "19/12/2026 23:59",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Manifestantes-protestam-contra-o-governo-Javier-Milei.png?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
+        "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
+        "data": "19/12/2026 23:54",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/08/GettyImages-1426582974.jpg?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+        "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+        "data": "19/12/2026 23:51",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/54270672584_07d45f49fa_o.jpg?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
+        "link": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/",
+        "data": "19/12/2026 23:46",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ministro-luiz-fux-plenario-stf.jpg?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "Falta sinalização mais contundente sobre como resolver o problema fiscal, avalia investidor",
+        "link": "https://www.cnnbrasil.com.br/economia/money/mercado/falta-sinalizacao-mais-contundente-sobre-como-resolver-o-problema-fiscal-avalia-investidor/",
+        "data": "19/12/2026 23:40",
+        "fonte": "CNN Brasil",
+        "metodo": "RSS",
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/ChatGPT-Image-20-de-mai.-de-2026-21_23_33.png?w=1200&h=630&crop=1"
+    },
+    {
+        "titulo": "Após deixar a CBF, Rodrigo Caetano acerta chegada ao Botafogo",
+        "link": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/apos-deixar-a-cbf-rodrigo-caetano-acerta-chegada-ao-botafogo/",
         "data": "19/12/2026 23:34",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/H_WdEq1AnXXG6YVo1P1TJdXMcaM=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/T/w8AE0kQmqAeTC9cDC1Zg/edicao-imagens-g1-16-.jpg"
-    },
-    {
-        "titulo": "Resultados das Loterias Caixa",
-        "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-        "data": "19/12/2026 23:33",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/WROqRHC6GCKq0jNzJFiGOnwCdCA=/smart/filters:strip_icc()/s2-g1.glbimg.com/u1iCRndo7ySmj-rP0aqotr6ZL5Q%3D/1338x0/filters%3Aformat%28jpeg%29/https%3A//i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/T/O/HbhSAMTXWWGVQevkl8bQ/captura-de-tela-2026-06-25-205539.png"
-    },
-    {
-        "titulo": "VÍDEOS: NE2 de sábado, 19 de dezembro de 2026",
-        "link": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-19-de-dezembro-de-2026.ghtml",
-        "data": "19/12/2026 23:25",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "http://s2.glbimg.com/E5UTSqyKmwyslaGad1a3OOvi-7g=/filters:max_age(3600)/s03.video.glbimg.com/deo/vi/18/96/15349618"
-    },
-    {
-        "titulo": "VÍDEOS: Jornal Anhanguera 2ª Edição de sábado, 19 de dezembro de 2026",
-        "link": "https://g1.globo.com/go/goias/edicao/2026/12/19/videos-jornal-anhanguera-2-edicao-de-sabado-19-de-dezembro-de-2026.ghtml",
-        "data": "19/12/2026 23:18",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "http://s2.glbimg.com/VL0yObuUN3z8un5MT7F5eS1uq38=/filters:max_age(3600)/s04.video.glbimg.com/deo/vi/91/95/15349591"
-    },
-    {
-        "titulo": "VÍDEOS: JL2 de sábado, 19 de dezembro de 2026",
-        "link": "https://g1.globo.com/pa/para/edicao/2026/12/19/videos-jl2-de-sabado-19-de-dezembro-de-2026.ghtml",
-        "data": "19/12/2026 23:16",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "http://s2.glbimg.com/V1Nlw-LMnYz6vtsvY6pqE0G0EqI=/filters:max_age(3600)/s01.video.glbimg.com/deo/vi/16/96/15349616"
-    },
-    {
-        "titulo": "Maranhão recebe 500 doses da vacina contra a mpox; veja quem pode se imunizar",
-        "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/19/maranhao-recebe-vacina-contra-mpox-veja-quem-pode-se-imunizar.ghtml",
-        "data": "19/12/2026 23:11",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/2Fzqok-4GHAbV-MOv9kJCClv9hw=/1300x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/a/D/mBvBaeRbesRWNAK1IefA/foto-e-montagem-vertical-3-.png"
-    },
-    {
-        "titulo": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
-        "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
-        "data": "19/12/2026 23:07",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/YTL1kZ2_t6zVabK11GaMT1oKClw=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/n/6/A161iQRNOPxeiBp7hBDw/whatsapp-image-2026-12-17-at-17.19.09.jpeg"
-    },
-    {
-        "titulo": "VÍDEOS: MG2 de sábado, 19 de dezembro de 2026",
-        "link": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-sabado-19-de-dezembro-de-2026.ghtml",
-        "data": "19/12/2026 23:06",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s.glbimg.com/jo/g1/static/live/imagens/img_facebook.png?g1"
-    },
-    {
-        "titulo": "Homem de 34 anos morre após ser ferido com arma branca em Petrolina",
-        "link": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/19/homem-de-34-anos-morre-apos-ser-ferido-com-arma-branca-em-petrolina.ghtml",
-        "data": "19/12/2026 23:04",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/_pj6yA3ZzFxjeF_h27afXcpQvCg=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/G/s/uBxgiaQCO0q8hJAkeSUQ/whatsapp-image-2023-11-17-at-18.49.33.jpeg"
-    },
-    {
-        "titulo": "Câmera flagra homem espalhando lixo na madrugada em rua de Macapá; VÍDEO",
-        "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/19/camera-flagra-homem-espalhando-lixo-na-madrugada-em-rua-de-macapa-video.ghtml",
-        "data": "19/12/2026 23:01",
-        "fonte": "G1",
-        "metodo": "RSS",
-        "image": "https://s2-g1.glbimg.com/pPC_sNBPd3GLOq_WJevWjCdedz8=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/2/nsDDLSR8qGiU75A4c1Gg/aleixo-g1-9-.jpg"
-    },
-    {
-        "titulo": "CBF divulga tabela do Campeonato Brasileiro de 2027; veja todos os jogos e as rodadas",
-        "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-do-campeonato-brasileiro-de-2027-veja-todos-os-jogos-e-as-rodadas/",
-        "data": "19/12/2026 23:27",
         "fonte": "CNN Brasil",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/12/trofeu-serie-a-campeonato-brasileiro-e1765129647282.jpg?w=1200&h=630&crop=1"
+        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/CONVOCACAO09092026-1-RODRIGO-CAETANO-1-e1789074162916.jpg?w=1200&h=630&crop=1"
     },
     {
-        "titulo": "Justiça cobra detalhes sobre show de Roger Waters na posse de Lula",
-        "link": "https://www.cnnbrasil.com.br/politica/justica-cobra-detalhes-sobre-show-de-roger-waters-na-posse-de-lula/",
-        "data": "19/12/2026 23:26",
-        "fonte": "CNN Brasil",
+        "titulo": "Resultado da Loteria Federal 6127 (19/12): bilhete 068019 leva R$ 500 mil",
+        "link": "https://jovempan.com.br/economia/resultado-da-loteria-federal-6127/",
+        "data": "20/12/2026 00:51",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/05/056aaedc357ad94a4e6fd17e6a59d5a5.jpeg?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-federal.jpg?w=1200&h=630&crop=1"
     },
     {
-        "titulo": "Entenda o provérbio chinês da montanha: como um velho ensina o valor da paciência",
-        "link": "https://www.cnnbrasil.com.br/curiosidades/entenda-o-proverbio-chines-da-montanha-como-um-velho-ensina-o-valor-da-paciencia/",
-        "data": "19/12/2026 23:00",
-        "fonte": "CNN Brasil",
+        "titulo": "MP dá 3 dias para prefeitura de São Paulo comprovar segurança do Réveillon na Paulista",
+        "link": "https://jovempan.com.br/brasil/mp-da-3-dias-para-prefeitura-de-sao-paulo-comprovar-seguranca-do-reveillon-na-paulista/",
+        "data": "20/12/2026 00:43",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/montanhas-dolomitas.jpg?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/reveillon-na-paulista.jpg?w=1000&h=600&crop=1"
     },
     {
-        "titulo": "Forte temporal coloca Rio de Janeiro em Estágio 2 e causa danos em São Januário",
-        "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/forte-temporal-coloca-rio-de-janeiro-em-estagio-2-e-causa-danos-em-sao-januario/",
-        "data": "19/12/2026 22:59",
-        "fonte": "CNN Brasil",
+        "titulo": "Governo publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+        "link": "https://jovempan.com.br/politica/governo-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+        "data": "20/12/2026 00:27",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/MOVIMENTO-NATAL_VIRADA-1.png?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/design-sem-nome-2026-05-28t142648.152.png?w=1000&h=600&crop=1"
     },
     {
-        "titulo": "Lula se irrita com pressão para indicar ministros de novo governo",
-        "link": "https://www.cnnbrasil.com.br/politica/lula-se-irrita-com-pressao-para-indicar-ministros-de-novo-governo/",
-        "data": "19/12/2026 22:59",
-        "fonte": "CNN Brasil",
+        "titulo": "Resultado da Timemania 2483 (19/12): ninguém acerta e prêmio vai a R$ 600 mil",
+        "link": "https://jovempan.com.br/economia/resultado-da-timemania-2483/",
+        "data": "20/12/2026 00:26",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/Thumb-para-corte-96.png?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-timemania.jpg?w=1200&h=630&crop=1"
     },
     {
-        "titulo": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, aponta Serasa",
-        "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-aponta-serasa/",
-        "data": "19/12/2026 22:55",
-        "fonte": "CNN Brasil",
+        "titulo": "Resultado do Dia de Sorte 1377 (19/12): ninguém acerta e prêmio vai a R$ 900 mil",
+        "link": "https://jovempan.com.br/economia/resultado-do-dia-de-sorte-1377/",
+        "data": "20/12/2026 00:26",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/37042_4DE893CEC2361889.jpg?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-diadesorte.jpg?w=1200&h=630&crop=1"
     },
     {
-        "titulo": "Aliadas de Janja são cotadas para ocupar cargos no Lula 4",
-        "link": "https://www.cnnbrasil.com.br/politica/aliadas-de-janja-sao-cotadas-para-ocupar-cargos-no-lula-4/",
-        "data": "19/12/2026 22:39",
-        "fonte": "CNN Brasil",
+        "titulo": "Resultado da Quina 7191 (19/12): ninguém acerta e prêmio vai a R$ 2,2 milhões",
+        "link": "https://jovempan.com.br/economia/resultado-da-quina-7191/",
+        "data": "20/12/2026 00:26",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/06/Captura-de-tela-2024-06-19-232401.png?w=820&h=493&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-quina.jpg?w=1200&h=630&crop=1"
     },
     {
-        "titulo": "Pressionado pelos EUA, presidente de Cuba ameaça: Ilha será “inferno na terra” para invasores",
-        "link": "https://www.cnnbrasil.com.br/internacional/pressionado-pelos-eua-presidente-de-cuba-ameaca-ilha-sera-inferno-na-terra-para-invasores/",
-        "data": "19/12/2026 22:33",
-        "fonte": "CNN Brasil",
+        "titulo": "Resultado da Lotofácil 3859 (19/12): aposta feita pela internet leva R$ 1,7 milhão",
+        "link": "https://jovempan.com.br/economia/resultado-da-lotofacil-3859/",
+        "data": "20/12/2026 00:26",
+        "fonte": "Jovem Pan",
         "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/06/33855_A02F75D00557D469.jpg?w=1200&h=630&crop=1"
-    },
-    {
-        "titulo": "Kalil e especialistas explicam medo da recidiva pós-tratamento oncológico",
-        "link": "https://www.cnnbrasil.com.br/saude/kalil-e-especialistas-explicam-medo-da-recidiva-pos-tratamento-oncologico/",
-        "data": "19/12/2026 22:30",
-        "fonte": "CNN Brasil",
-        "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ED_CNN_PGM_SNV_VIDA_APOS_O_CANCER_MD_frame_21477-e1797605103630.jpeg?w=1200&h=630&crop=1"
-    },
-    {
-        "titulo": "Da ausência no circuito ao tetra: o caminho de Gabriel Medina até novo título mundial",
-        "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/da-ausencia-no-circuito-ao-tetra-o-caminho-de-gabriel-medina-ate-novo-titulo-mundial/",
-        "data": "19/12/2026 22:28",
-        "fonte": "CNN Brasil",
-        "metodo": "RSS",
-        "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/gabriel_medina_surfe-e1797591781987.jpg?w=1200&h=630&crop=1"
+        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/jp-volantes-lotofacil.jpg?w=1200&h=630&crop=1"
     },
     {
         "titulo": "Adiamento da reforma está sujeito a questionamentos, dizem tributaristas",
@@ -184,140 +240,84 @@
         "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/Gilmar-Mendes.jpg?w=750&h=463&crop=1"
     },
     {
-        "titulo": "Adiar reforma tributária por dois meses só traz prejuízos, diz Hauly",
-        "link": "https://jovempan.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly/",
-        "data": "19/12/2026 22:45",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/luiz_carlos_hauly.webp?w=1170&h=630&crop=1"
-    },
-    {
-        "titulo": "CBF divulga tabela do Brasileirão 2027; Palmeiras e São Paulo jogam 1ª rodada em casa",
-        "link": "https://jovempan.com.br/esportes/futebol/cbf-divulga-tabela-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1a-rodada-em-casa/",
-        "data": "19/12/2026 22:38",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/07/brasileirao.jpg?w=1000&h=630&crop=1"
-    },
-    {
-        "titulo": "CBF divulga tabela completa do Brasileirão 2027; Palmeiras e São Paulo jogam 1ª rodada em casa",
-        "link": "https://jovempan.com.br/esportes/cbf-divulga-tabela-completa-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1a-rodada-em-casa/",
-        "data": "19/12/2026 22:35",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/05/rodada-do-brasileirao-contou-com-algumas-polemicas-de-arbitragem-foto-divulgacao-brasileirao.jpg?w=896&h=560&crop=1"
-    },
-    {
-        "titulo": "Defesa Civil do Rio de Janeiro alerta para chuva forte na capital",
-        "link": "https://jovempan.com.br/brasil/defesa-civil-do-rio-de-janeiro-alerta-para-chuva-forte-na-capital/",
-        "data": "19/12/2026 22:09",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/01/chuvas.jpg?w=999&h=603&crop=1"
-    },
-    {
-        "titulo": "Dosimetria já reduziu penas de 107 condenados por atos golpistas",
-        "link": "https://jovempan.com.br/politica/dosimetria-ja-reduziu-penas-de-107-condenados-por-atos-golpistas/",
-        "data": "19/12/2026 21:13",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/03/04_retro_2023_atos_golpistas.jpg?w=1000&h=630&crop=1"
-    },
-    {
-        "titulo": "Cantareira recebe em 7 dias o equivalente a 20 dias de captação",
-        "link": "https://jovempan.com.br/brasil/cantareira-recebe-em-7-dias-o-equivalente-a-20-dias-de-captacao/",
-        "data": "19/12/2026 21:12",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2025/10/1582287484-cantareira-10.jpeg?w=1200&h=630&crop=1"
-    },
-    {
-        "titulo": "Brasil adere à Carta Internacional de Dados Abertos",
-        "link": "https://jovempan.com.br/brasil/brasil-adere-a-carta-internacional-de-dados-abertos/",
-        "data": "19/12/2026 21:07",
-        "fonte": "Jovem Pan",
-        "metodo": "RSS",
-        "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/08/vazamento-de-dados.jpg?w=1000&h=600&crop=1"
-    },
-    {
-        "titulo": "Segurança ou discriminação: Leitores divergem sobre revistas para acessar praias",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/seguranca-ou-discriminacao-leitores-divergem-sobre-revistas-para-acessar-praias.shtml",
-        "data": "19/12/2026 23:30",
+        "titulo": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
+        "data": "20/12/2026 02:27",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/15/17973788966b21d350a41cd_1797378896_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/17/17975148416b23e6593fda6_1797514841_3x2_rt.jpg"
     },
     {
-        "titulo": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
-        "data": "19/12/2026 23:30",
+        "titulo": "A dívida indexada",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
+        "data": "20/12/2026 02:10",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/06/05/17807134866a23880eb04d4_1780713486_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2023/02/27/167751994563fcec493a6d0_1677519945_3x2_rt.jpg"
     },
     {
-        "titulo": "Por fim do acordão da impunidade e pela reforma do Supremo",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/por-fim-do-acordao-da-impunidade-e-pela-reforma-do-supremo.shtml",
-        "data": "19/12/2026 23:12",
+        "titulo": "Saiba como lavar e quando é preciso trocar dez utensílios usados na cozinha",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/comida/2026/12/saiba-como-lavar-e-quando-e-preciso-trocar-dez-utensilios-usados-na-cozinha.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976922436b269b53c0a2f_1797692243_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2025/10/08/175992918568e6636143bb9_1759929185_3x2_rt.jpg"
     },
     {
-        "titulo": "O que se dizia no Natal de 2014, antes da explosão de crises que nos assombram até hoje",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
-        "data": "19/12/2026 23:10",
+        "titulo": "Receita de campanha é maior que de última eleição com doação empresarial, e custo pode subir",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/receita-de-campanha-e-maior-que-de-ultima-eleicao-com-doacao-empresarial-e-custo-pode-subir.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/10/27/17931338186ae10cfad72f9_1793133818_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/18/17976261296b2599113de9e_1797626129_3x2_rt.jpg"
     },
     {
-        "titulo": "Morre Eliseu Alves, criador da Embrapa, aos 95 anos",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
-        "data": "19/12/2026 22:54",
+        "titulo": "Lula faz você achar que deve, mas entreguei além das expectativas, diz Haddad",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-faz-voce-achar-que-deve-mas-entreguei-alem-das-expectativas-diz-haddad.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/04/17/177646422469e2b16088194_1776464224_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976510306b25fa562bdf7_1797651030_3x2_rt.jpg"
     },
     {
-        "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-        "data": "19/12/2026 22:47",
+        "titulo": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nascidos-na-republica-velha-centenarios-dizem-continuar-votando-por-dever-civico.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977221846b271048c15fa_1797722184_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/11/17970267636b1c73cb35212_1797026763_3x2_rt.jpg"
     },
     {
-        "titulo": "'Duvido que todo o contingente do canal cumpra cegamente os comandos', diz leitora sobre grupo 'Exército do Lula'",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/duvido-que-todo-o-contingente-do-canal-cumpra-cegamente-os-comandos-diz-leitora-sobre-grupo-exercito-do-lula.shtml",
-        "data": "19/12/2026 22:40",
+        "titulo": "Quase fui vítima de um golpe literário",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/quase-fui-vitima-de-um-golpe-literario.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/07/17966421096b16953d5b9b3_1796642109_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2025/07/03/1751546066686678d2e27b4_1751546066_3x2_rt.jpg"
     },
     {
-        "titulo": "Chuvas isolam comunidades e deixam cidades em situação de emergência em MS",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/chuvas-isolam-comunidades-e-deixam-cidades-em-situacao-de-emergencia-em-ms.shtml",
-        "data": "19/12/2026 22:39",
+        "titulo": "Kast faz 4ª reforma ministerial no Chile em menos de um ano de mandato",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/kast-faz-4a-reforma-ministerial-no-chile-em-menos-de-um-ano-de-mandato.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977198126b270704aa326_1797719812_3x2_lg.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976643206b262e40b4412_1797664320_3x2_xl.jpg"
     },
     {
-        "titulo": "O barquinho em 2027",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/o-barquinho-em-2027.shtml",
-        "data": "19/12/2026 22:38",
+        "titulo": "Neofascistas reergueram a cabeça na Itália, diz escritor",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/neofascistas-reergueram-a-cabeca-na-italia-diz-escritor.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977197576b2706cdd0d17_1797719757_3x2_lg.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17976850866b267f5ef106b_1797685086_3x2_rt.jpg"
     },
     {
-        "titulo": "Herson Capri critica cancelamento de peça de Edwin Luisi: 'Uma censura artística'",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/herson-capri-critica-cancelamento-de-peca-de-edwin-luisi-uma-censura-artistica.shtml",
-        "data": "19/12/2026 22:28",
+        "titulo": "Consultoria de marketing acusa senador de calote e cobra R$ 600 mil",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/consultoria-de-marketing-acusa-senador-de-calote-e-cobra-r-600-mil.shtml",
+        "data": "20/12/2026 02:00",
         "fonte": "Folha de S.Paulo",
         "metodo": "RSS",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/19/17977187926b270308408d3_1797718792_3x2_rt.jpg"
+        "image": "https://f.i.uol.com.br/fotografia/2026/05/17/17789875266a093206039ca_1778987526_3x2_rt.jpg"
     },
     {
         "titulo": "Chuva e alta temporada provocam filas e atrasos nos aeroportos de São Paulo",
@@ -400,84 +400,116 @@
         "image": "https://classic.exame.com/wp-content/uploads/2017/12/2017-12-06t095915z_1_lynxmpedb50po_rtroptp_3_usa-trump-israel-e1512555474909.jpg"
     },
     {
-        "titulo": "Veja a previsão do tempo para o verão no RS",
-        "link": "https://www.terra.com.br/noticias/previsao-do-tempo/veja-a-previsao-do-tempo-para-o-verao-no-rs,404fc4bdefc42eb5f2029f2c7303bc7atimjps1p.html",
-        "data": "19/12/2026 23:30",
+        "titulo": "Gabriel Medina festeja tetra com bandeira do Atlético sem querer",
+        "link": "https://www.terra.com.br/esportes/surfe/gabriel-medina-festeja-tetra-com-bandeira-do-atletico-sem-querer,072a5e7c6585be130116e7ddfc01f0f6l0vvsv5a.html",
+        "data": "20/12/2026 02:40",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/46978349-veraosolfreepik-1536x864-1-1024x576.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/120737177-gabriel-medina-bandeira-atletico-mineiroeasy-resizecom-610x400.jpg"
     },
     {
-        "titulo": "Flamengo revê oferta e pode negociar Pedro em 2027",
-        "link": "https://www.terra.com.br/esportes/flamengo/flamengo-reve-oferta-e-pode-negociar-pedro-em-2027,0db20795f8fb2063cca02ade5c796c16afblsj4f.html",
-        "data": "19/12/2026 23:25",
+        "titulo": "Corinthians: Marcelinho Carioca dispara contra gestão e cobra investigação",
+        "link": "https://www.terra.com.br/esportes/corinthians/corinthians-marcelinho-carioca-dispara-contra-gestao-e-cobra-investigacao,99ad697072aadafcc632118c09c7757869sa2wxt.html",
+        "data": "20/12/2026 02:30",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/1167141017-2026-flamengo-cska-atacante-pedro.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/955233472-marcelinhocarioca-610x400.jpg"
     },
     {
-        "titulo": "Rodrigo Caetano aceita projeto e assume o futebol do Botafogo",
-        "link": "https://www.terra.com.br/esportes/botafogo/rodrigo-caetano-aceita-projeto-e-assume-o-futebol-do-botafogo,dcb5bd1597c81c9bcad676907934ba6551l35xsk.html",
-        "data": "19/12/2026 23:25",
+        "titulo": "Esposa de Medina critica bandeira com escudo do Atlético-MG, e web ironiza: 'Tribunal de minúsculas causas'",
+        "link": "https://www.terra.com.br/esportes/surfe/esposa-de-medina-critica-bandeira-com-escudo-do-atletico-mg-e-web-ironiza-tribunal-de-minusculas-causas,542e422c152f2c8d4acf4dbb0a4e6b1dzdg7zo7h.html",
+        "data": "20/12/2026 02:15",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/596462790-image-114-1024x576easy-resizecom-610x400.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/polemica-com-a-bandeira-do-medina-s504ett5mzar.jpg"
     },
     {
-        "titulo": "CBF acaba com restrição e pode beneficiar Abel Ferreira",
-        "link": "https://www.terra.com.br/esportes/palmeiras/cbf-acaba-com-restricao-e-pode-beneficiar-abel-ferreira,984e6fbffdb5e4acc72ac424624caed2y64845px.html",
-        "data": "19/12/2026 23:25",
+        "titulo": "Palmeiras disputa Cristian Medina com River Plate após saída do Botafogo",
+        "link": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-disputa-cristian-medina-com-river-plate-apos-saida-do-botafogo,30c541832a589a257c7497814aceee74riy3zmmu.html",
+        "data": "20/12/2026 02:12",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/1639438229-5a1000e1-89e7-4860-94e3-d805994d18b6.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1338475927-2026-botafogo-palmeiras-boca-juniors-river-plate-volante-cristian-medina-contrato.jpg"
     },
     {
-        "titulo": "São Paulo conhece ordem dos confrontos no Brasileirão de 2027",
-        "link": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-conhece-ordem-dos-confrontos-no-brasileirao-de-2027,2768146b031243a1bc3636fff2bc50287pohkvho.html",
-        "data": "19/12/2026 23:08",
+        "titulo": "Duas semanas após saída do Atlético, Paulo Bracks expõe balanço de gestão",
+        "link": "https://www.terra.com.br/esportes/atletico-mg/duas-semanas-apos-saida-do-atletico-paulo-bracks-expoe-balanco-de-gestao,5de33072632a78f4d99c54ff06012944xl309xx7.html",
+        "data": "20/12/2026 02:10",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/1618858435-bobadillaspfc.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/811794868-55026457912d702f51a8fkeasy-resizecom-610x400.jpg"
     },
     {
-        "titulo": "Richarlison explica polêmica com influenciadora: \"Não tinha nada demais\"",
-        "link": "https://www.terra.com.br/esportes/futebol/richarlison-explica-polemica-com-influenciadora-nao-tinha-nada-demais,43b2be68f28eec8da0fdfec705480465fpt46jls.html",
-        "data": "19/12/2026 23:03",
+        "titulo": "Não foi o piloto! Identidade do admirador de Virgínia Fonseca em Dubai é revelada; saiba quem enviou buquês gigantes de flores para a influencer",
+        "link": "https://www.terra.com.br/diversao/gente/nao-foi-o-piloto-identidade-do-admirador-de-virginia-fonseca-em-dubai-e-revelada-saiba-quem-enviou-buques-gigantes-de-flores-para-a-influencer,b880ad2d295d67b96d502997e72469a9f15si4pe.html",
+        "data": "20/12/2026 01:50",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/1371619674-2x1-richarlison-belle-kinzeleasy-resizecom-610x400.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/895377563-463e37be84b1e080-1400x823-2.jpg"
     },
     {
-        "titulo": "Dois descartados custam R$ 1,6 milhão por mês ao Flamengo",
-        "link": "https://www.terra.com.br/esportes/flamengo/dois-descartados-custam-r-16-milhao-por-mes-ao-flamengo,712a7e0db0f99ba473b9c426b56473c1zc5hnqaj.html",
-        "data": "19/12/2026 23:00",
+        "titulo": "Apresentador do Brasil Urgente tem aliança roubada quando estava a caminho da Band",
+        "link": "https://www.terra.com.br/diversao/tv/apresentador-do-brasil-urgente-tem-alianca-roubada-quando-estava-a-caminho-da-band,d32a49873670d5e19b5f7f19634d3e4e1pigavg6.html",
+        "data": "20/12/2026 02:25",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/590753035-2026-flamengo-luiz-eduardo-baptista-matias-vina-allan-souza.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/design-sem-nome-2026-12-19t223653-712-sl6664dere5i.png"
     },
     {
-        "titulo": "Fluminense conhece a ordem dos confrontos no Brasileirão de 2027",
-        "link": "https://www.terra.com.br/esportes/fluminense/fluminense-conhece-a-ordem-dos-confrontos-no-brasileirao-de-2027,4027dac5ea3529ea859f135335451aeb1u5swqd5.html",
-        "data": "19/12/2026 22:59",
+        "titulo": "Alan Franco vai render valor expressivo ao Atlético-MG",
+        "link": "https://www.terra.com.br/esportes/atletico-mg/alan-franco-vai-render-valor-expressivo-ao-atletico-mg,bf7f8f32e42ef7f9883212b0638f406d24njzt6x.html",
+        "data": "20/12/2026 01:36",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/2007477772-2026-copa-libertadores-da-america-fluminense-zagueiro-thiago-silva-1.jpg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1038825390-alan-franco.jpg"
     },
     {
-        "titulo": "Grêmio acerta contratação para o setor ofensivo após saída de Pavon",
-        "link": "https://www.terra.com.br/esportes/gremio/gremio-acerta-contratacao-para-o-setor-ofensivo-apos-saida-de-pavon,b54973063241ec94536827a508b2f936hnu9y4f8.html",
-        "data": "19/12/2026 22:57",
+        "titulo": "Em jogo com golaço e confusão, River Plate é campeão na Argentina",
+        "link": "https://www.terra.com.br/esportes/argentina/em-jogo-com-golaco-e-confusao-river-plate-e-campeao-na-argentina,1fa6730a1289407104b1596136f9ab70jkhf2fny.html",
+        "data": "20/12/2026 01:41",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/66344483-img0722-2048x1366.jpeg"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/252877351-river-plate-x-belgrano-de-cordoba-3-610x400.jpg"
     },
     {
-        "titulo": "Drika Marinho vai parar no hospital após atravessar o dedo com um garfo",
-        "link": "https://www.terra.com.br/diversao/gente/drika-marinho-vai-parar-no-hospital-apos-atravessar-o-dedo-com-um-garfo,e823904992780c48166b6bb2938bacceobovnua4.html",
-        "data": "19/12/2026 22:56",
+        "titulo": "Internacional vai receber valor expressivo graças a Rochet",
+        "link": "https://www.terra.com.br/esportes/internacional/internacional-vai-receber-valor-expressivo-gracas-a-rochet,b0eb883254c4cda9b9b3ef4c2d10a75e2r4nugx2.html",
+        "data": "20/12/2026 01:31",
         "fonte": "Terra",
         "metodo": "RSS",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/19/design-sem-nome-2026-12-19t195507-599-t4hucz679s8l.png"
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/20/1726828401-sergio-rochet-goleiro-do-internacional.jpg"
+    },
+    {
+        "titulo": "Brasileirão 2027: CBF divulga tabela da Série A; confira jogos da primeira rodada",
+        "link": "https://veja.abril.com.br/esporte/brasileirao-2027-cbf-divulga-tabela-da-serie-a-confira-jogos-da-primeira-rodada/",
+        "data": "20/12/2026 00:53",
+        "fonte": "Veja",
+        "metodo": "RSS",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2025/11/Taca-da-Serie-A-do-Brasileirao.jpeg?quality=70&strip=info&resize=1200,630&crop=1"
+    },
+    {
+        "titulo": "Lula ajusta a rota ao negociar por cima uma nova aliança política",
+        "link": "https://veja.abril.com.br/politica/lula-ajusta-a-rota-ao-negociar-por-cima-uma-nova-alianca-politica/",
+        "data": "20/12/2026 00:35",
+        "fonte": "Veja",
+        "metodo": "RSS",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/09/55614489954_ac52c9289d_o.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+    },
+    {
+        "titulo": "Em visita ao Alto Tietê, Tarcísio afirma não ter solução imediata para enchentes",
+        "link": "https://veja.abril.com.br/brasil/em-visita-ao-alto-tiete-tarcisio-afirma-nao-ter-solucao-imediata-para-enchentes/",
+        "data": "20/12/2026 00:29",
+        "fonte": "Veja",
+        "metodo": "RSS",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/whatsapp-image-2026-12-19-at-133058.jpg?quality=70&strip=info&resize=1200,630&crop=1"
+    },
+    {
+        "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+        "link": "https://veja.abril.com.br/economia/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/",
+        "data": "19/12/2026 23:59",
+        "fonte": "Veja",
+        "metodo": "RSS",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-18.25.33.jpeg?quality=70&strip=info&resize=1200,630&crop=1"
     },
     {
         "titulo": "Policiais israelenses ficam feridos em marcha pró-Netanyahu em Tel Aviv",
@@ -526,37 +558,5 @@
         "fonte": "Veja",
         "metodo": "RSS",
         "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/luciana-santos-1.jpeg?quality=70&strip=info&resize=1200,630&crop=1"
-    },
-    {
-        "titulo": "Pietro Antonelli reage a críticas e à ausência de cena íntima em ‘Quem Ama Cuida’",
-        "link": "https://veja.abril.com.br/cultura/pietro-antonelli-reage-a-criticas-e-a-ausencia-de-cena-intima-em-quem-ama-cuida/",
-        "data": "19/12/2026 22:00",
-        "fonte": "Veja",
-        "metodo": "RSS",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2026/05/pietro.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-    },
-    {
-        "titulo": "Com o tetra, Medina avança em ranking de maiores campeões da WSL; confira a lista",
-        "link": "https://veja.abril.com.br/esporte/com-o-tetra-medina-avanca-em-ranking-de-maiores-campeoes-da-wsl-confira-a-lista/",
-        "data": "19/12/2026 21:58",
-        "fonte": "Veja",
-        "metodo": "RSS",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2026/09/GettyImages-2309987685.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-    },
-    {
-        "titulo": "Aos 194 anos, tartaruga mais velha do mundo entra para galeria de ícones do Guinness",
-        "link": "https://veja.abril.com.br/ciencia/aos-194-anos-tartaruga-mais-velha-do-mundo-entra-para-galeria-de-icones-do-guinness/",
-        "data": "19/12/2026 21:51",
-        "fonte": "Veja",
-        "metodo": "RSS",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2022/12/MAW61E_fotoarena.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1"
-    },
-    {
-        "titulo": "Equipe médica atualiza estado de saúde de José Sarney, internado na UTI",
-        "link": "https://veja.abril.com.br/politica/equipe-medica-atualiza-estado-de-saude-de-jose-sarney-internado-na-uti/",
-        "data": "19/12/2026 21:21",
-        "fonte": "Veja",
-        "metodo": "RSS",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2026/09/2020_JOSE-SARNEY-ENTREVISTA-2020-08.jpg?quality=70&strip=info&resize=1200,630&crop=1"
     }
 ]
